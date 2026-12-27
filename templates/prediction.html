@@ -1,0 +1,168 @@
+{% extends "layout.html" %}
+
+{% block title %}Prediction - Wildfire Risk Assessment{% endblock %}
+
+{% block content %}
+<!-- Page Header -->
+<section class="page-header">
+    <div class="page-header-content">
+        <h1>Wildfire Risk Prediction</h1>
+        <p>Upload satellite imagery for AI-powered risk assessment</p>
+    </div>
+</section>
+
+<!-- Prediction Interface Section -->
+<section class="prediction-section">
+    <div class="prediction-container">
+        <!-- Upload Card -->
+        <div class="prediction-card">
+            <div class="card-header">
+                <h2><i class="fas fa-cloud-upload-alt"></i> Upload Satellite Image</h2>
+                <p>Drag and drop your image or click to browse</p>
+            </div>
+            
+            <div class="upload-area" id="uploadArea">
+                <input type="file" id="imageInput" accept="image/png, image/jpeg, image/jpg, image/tiff" hidden>
+                
+                <div class="upload-content" id="uploadContent">
+                    <div class="upload-icon-wrapper">
+                        <i class="fas fa-cloud-upload-alt upload-icon"></i>
+                    </div>
+                    <h3>Drag & Drop Image Here</h3>
+                    <p class="upload-text">or</p>
+                    <button class="btn btn-browse" id="browseBtn">
+                        <i class="fas fa-folder-open"></i> Browse Files
+                    </button>
+                    <p class="upload-hint">Supported formats: PNG, JPG, JPEG, TIFF (Max 16MB)</p>
+                </div>
+                
+                <div class="image-preview-wrapper" id="imagePreviewWrapper" hidden>
+                    <img id="imagePreview" src="" alt="Preview" class="image-preview">
+                    <button class="remove-image-btn" id="removeImageBtn" title="Remove Image">
+                        <i class="fas fa-times"></i>
+                    </button>
+                    <div class="image-info" id="imageInfo">
+                        <i class="fas fa-check-circle"></i>
+                        <span id="imageName">image.jpg</span>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="btn btn-predict" id="predictBtn" disabled>
+                <i class="fas fa-brain"></i>
+                <span>Analyze Image</span>
+            </button>
+        </div>
+        
+        <!-- Results Card -->
+        <div class="results-card" id="resultsCard" hidden>
+            <div class="card-header">
+                <h2><i class="fas fa-chart-line"></i> Prediction Results</h2>
+            </div>
+            
+            <!-- Loading State -->
+            <div class="loading-state" id="loadingState">
+                <div class="loader"></div>
+                <p>Analyzing satellite imagery...</p>
+                <small>This may take a few seconds</small>
+            </div>
+            
+            <!-- Results Display -->
+            <div class="results-display" id="resultsDisplay" hidden>
+                <div class="result-main">
+                    <div class="result-icon" id="resultIcon">
+                        🔥
+                    </div>
+                    <h3 id="resultTitle" class="result-title">High Risk</h3>
+                    <p id="resultMessage" class="result-message">
+                        Immediate wildfire threat detected. Evacuation recommended.
+                    </p>
+                </div>
+                
+                <div class="result-details">
+                    <div class="detail-item">
+                        <span class="detail-label">
+                            <i class="fas fa-exclamation-triangle"></i> Risk Level:
+                        </span>
+                        <span class="detail-value" id="riskLevel">High Risk</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">
+                            <i class="fas fa-percentage"></i> Confidence:
+                        </span>
+                        <span class="detail-value" id="confidence">95%</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">
+                            <i class="fas fa-clock"></i> Analyzed:
+                        </span>
+                        <span class="detail-value" id="timestamp">2026-03-02 14:30:25</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">
+                            <i class="fas fa-code-branch"></i> Model:
+                        </span>
+                        <span class="detail-value" id="modelVersion">v1.0</span>
+                    </div>
+                </div>
+                
+                <div class="risk-factors">
+                    <h4><i class="fas fa-list"></i> Risk Factors Detected:</h4>
+                    <ul id="riskFactorsList">
+                        <li>High temperature anomalies detected</li>
+                        <li>Low vegetation moisture content</li>
+                        <li>Strong wind patterns observed</li>
+                    </ul>
+                </div>
+                
+                <div class="result-actions">
+                    <button class="btn btn-secondary" id="analyzeAnotherBtn">
+                        <i class="fas fa-redo"></i> Analyze Another Image
+                    </button>
+                    <button class="btn btn-outline" id="downloadReportBtn">
+                        <i class="fas fa-download"></i> Download Report
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Info Card -->
+        <div class="info-card">
+            <h3><i class="fas fa-info-circle"></i> How to Use</h3>
+            <ol class="info-list">
+                <li>
+                    <strong>Upload Image:</strong> Select a satellite image of the area you want to analyze. 
+                    Images should be in PNG, JPG, or TIFF format.
+                </li>
+                <li>
+                    <strong>Wait for Analysis:</strong> Our AI model will process the image using CNN and LSTM 
+                    networks to detect wildfire risk patterns.
+                </li>
+                <li>
+                    <strong>Review Results:</strong> Check the risk level, confidence score, and identified 
+                    risk factors to make informed decisions.
+                </li>
+                <li>
+                    <strong>Take Action:</strong> Based on the prediction, implement appropriate prevention 
+                    measures or alert emergency services.
+                </li>
+            </ol>
+            
+            <div class="info-tips">
+                <h4><i class="fas fa-lightbulb"></i> Tips for Best Results:</h4>
+                <ul>
+                    <li>Use recent satellite imagery (within last 24-48 hours)</li>
+                    <li>Ensure images are clear and cloud-free</li>
+                    <li>Higher resolution images provide more accurate predictions</li>
+                    <li>Multi-spectral imagery (including IR bands) works best</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}
+
+{% block extra_js %}
+<script src="{{ url_for('static', filename='js/prediction.js') }}"></script>
+{% endblock %}

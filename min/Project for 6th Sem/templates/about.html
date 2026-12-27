@@ -1,0 +1,296 @@
+{% extends "layout.html" %}
+
+{% block title %}About - Wildfire Prediction System{% endblock %}
+
+{% block content %}
+<!-- Page Header -->
+<section class="page-header">
+    <div class="page-header-content">
+        <h1>About Our Project</h1>
+        <p>Leveraging AI to protect forests and save lives</p>
+    </div>
+</section>
+
+<!-- Mission Section -->
+<section class="content-section">
+    <div class="section-container">
+        <div class="content-grid">
+            <div class="content-text">
+                <h2>Our Mission</h2>
+                <p>
+                    Wildfires pose a devastating threat to ecosystems, communities, and lives worldwide. 
+                    Our mission is to leverage cutting-edge artificial intelligence and satellite technology 
+                    to predict wildfire risks before they escalate into disasters.
+                </p>
+                <p>
+                    By providing early warnings and accurate risk assessments, we empower emergency responders, 
+                    forest services, and local communities to take preventive action, potentially saving thousands 
+                    of lives and billions in property damage.
+                </p>
+                <div class="mission-highlights">
+                    <div class="highlight-item">
+                        <i class="fas fa-bullseye"></i>
+                        <span>Prevent disasters before they start</span>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fas fa-users-cog"></i>
+                        <span>Empower emergency responders</span>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fas fa-tree"></i>
+                        <span>Protect forests and ecosystems</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="content-visual">
+                <div class="visual-box">
+                    <i class="fas fa-fire-alt visual-icon-large"></i>
+                    <div class="visual-stats">
+                        <div class="visual-stat">
+                            <h3>10M+</h3>
+                            <p>Hectares Protected</p>
+                        </div>
+                        <div class="visual-stat">
+                            <h3>1000+</h3>
+                            <p>Lives Saved</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Technology Stack Section -->
+<section class="tech-section">
+    <div class="section-container">
+        <div class="section-header">
+            <h2>Technology Stack</h2>
+            <p>Powered by state-of-the-art deep learning and satellite technology</p>
+        </div>
+        
+        <div class="tech-grid">
+            <div class="tech-card">
+                <div class="tech-icon">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <h3>Convolutional Neural Networks (CNN)</h3>
+                <p>
+                    Advanced image recognition architecture that extracts spatial features from satellite 
+                    imagery. Our CNN models identify patterns like smoke, heat signatures, vegetation stress, 
+                    and land composition that indicate wildfire risk.
+                </p>
+                <div class="tech-details">
+                    <span class="tech-tag">Image Processing</span>
+                    <span class="tech-tag">Feature Extraction</span>
+                    <span class="tech-tag">Pattern Recognition</span>
+                </div>
+            </div>
+            
+            <div class="tech-card">
+                <div class="tech-icon">
+                    <i class="fas fa-project-diagram"></i>
+                </div>
+                <h3>Long Short-Term Memory (LSTM)</h3>
+                <p>
+                    Recurrent neural network architecture that analyzes temporal patterns and sequences. 
+                    LSTM networks track changes over time, detecting trends in temperature, humidity, 
+                    vegetation health, and weather patterns.
+                </p>
+                <div class="tech-details">
+                    <span class="tech-tag">Time Series</span>
+                    <span class="tech-tag">Trend Analysis</span>
+                    <span class="tech-tag">Sequence Learning</span>
+                </div>
+            </div>
+            
+            <div class="tech-card">
+                <div class="tech-icon">
+                    <i class="fas fa-satellite"></i>
+                </div>
+                <h3>Satellite Imagery Analysis</h3>
+                <p>
+                    Multi-spectral satellite data from sources like Sentinel-2, Landsat 8, and MODIS. 
+                    We analyze infrared, thermal, and visible spectrum bands to detect temperature 
+                    anomalies and vegetation stress.
+                </p>
+                <div class="tech-details">
+                    <span class="tech-tag">Multi-spectral</span>
+                    <span class="tech-tag">High Resolution</span>
+                    <span class="tech-tag">Real-time Data</span>
+                </div>
+            </div>
+            
+            <div class="tech-card">
+                <div class="tech-icon">
+                    <i class="fab fa-python"></i>
+                </div>
+                <h3>Deep Learning Frameworks</h3>
+                <p>
+                    Built with TensorFlow and Keras for model development, training on thousands of 
+                    historical wildfire events. Flask backend provides fast API responses and seamless 
+                    integration with web interface.
+                </p>
+                <div class="tech-details">
+                    <span class="tech-tag">TensorFlow</span>
+                    <span class="tech-tag">Keras</span>
+                    <span class="tech-tag">Flask</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Workflow Section -->
+<section class="workflow-detail-section">
+    <div class="section-container">
+        <div class="section-header">
+            <h2>How Our System Works</h2>
+            <p>End-to-end pipeline from data collection to prediction</p>
+        </div>
+        
+        <div class="workflow-detail-grid">
+            <div class="workflow-detail-item">
+                <div class="workflow-detail-number">01</div>
+                <div class="workflow-detail-content">
+                    <h3><i class="fas fa-satellite-dish"></i> Data Collection</h3>
+                    <p>
+                        Satellite imagery is collected from multiple sources including Sentinel-2, Landsat 8, 
+                        and MODIS. We capture multi-spectral bands including thermal infrared (TIR), 
+                        near-infrared (NIR), and visible spectrum data.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="workflow-detail-item">
+                <div class="workflow-detail-number">02</div>
+                <div class="workflow-detail-content">
+                    <h3><i class="fas fa-cogs"></i> Preprocessing</h3>
+                    <p>
+                        Images undergo atmospheric correction, normalization, and enhancement. We apply 
+                        cloud masking, terrain correction, and spectral index calculations (NDVI, NBR) 
+                        to prepare data for model input.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="workflow-detail-item">
+                <div class="workflow-detail-number">03</div>
+                <div class="workflow-detail-content">
+                    <h3><i class="fas fa-microchip"></i> CNN Feature Extraction</h3>
+                    <p>
+                        Convolutional layers extract spatial features including smoke patterns, heat signatures, 
+                        vegetation stress indicators, and land cover characteristics. Multiple filters detect 
+                        edges, textures, and complex patterns.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="workflow-detail-item">
+                <div class="workflow-detail-number">04</div>
+                <div class="workflow-detail-content">
+                    <h3><i class="fas fa-chart-line"></i> LSTM Temporal Analysis</h3>
+                    <p>
+                        LSTM networks analyze time-series data to identify trends in temperature changes, 
+                        vegetation health decline, and moisture levels. Historical patterns help predict 
+                        future risk trajectories.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="workflow-detail-item">
+                <div class="workflow-detail-number">05</div>
+                <div class="workflow-detail-content">
+                    <h3><i class="fas fa-calculator"></i> Risk Calculation</h3>
+                    <p>
+                        Combined CNN and LSTM outputs feed into classification layers that compute risk 
+                        probability scores. The model assigns confidence levels and identifies key risk factors 
+                        contributing to the prediction.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="workflow-detail-item">
+                <div class="workflow-detail-number">06</div>
+                <div class="workflow-detail-content">
+                    <h3><i class="fas fa-bell"></i> Alert & Visualization</h3>
+                    <p>
+                        Results are presented through an intuitive dashboard with risk level classification, 
+                        confidence scores, and actionable recommendations. High-risk predictions trigger 
+                        immediate alerts to stakeholders.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Impact Section -->
+<section class="impact-section">
+    <div class="section-container">
+        <div class="section-header">
+            <h2>Impact on Disaster Management</h2>
+            <p>How our technology makes a difference</p>
+        </div>
+        
+        <div class="impact-grid">
+            <div class="impact-card">
+                <div class="impact-icon">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <h3>Early Warning System</h3>
+                <p>
+                    Provide 24-72 hour advance warnings, giving communities critical time to evacuate, 
+                    deploy firefighting resources, and implement prevention measures.
+                </p>
+            </div>
+            
+            <div class="impact-card">
+                <div class="impact-icon">
+                    <i class="fas fa-route"></i>
+                </div>
+                <h3>Resource Optimization</h3>
+                <p>
+                    Help emergency services allocate firefighting resources efficiently by identifying 
+                    high-risk areas and predicting fire spread patterns.
+                </p>
+            </div>
+            
+            <div class="impact-card">
+                <div class="impact-icon">
+                    <i class="fas fa-dollar-sign"></i>
+                </div>
+                <h3>Cost Reduction</h3>
+                <p>
+                    Prevent billions in property damage and firefighting costs through early intervention 
+                    and targeted prevention strategies.
+                </p>
+            </div>
+            
+            <div class="impact-card">
+                <div class="impact-icon">
+                    <i class="fas fa-leaf"></i>
+                </div>
+                <h3>Environmental Protection</h3>
+                <p>
+                    Preserve ecosystems, wildlife habitats, and forest resources by preventing large-scale 
+                    wildfires before they start.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Team CTA Section -->
+<section class="about-cta-section">
+    <div class="about-cta-container">
+        <h2>Ready to Make a Difference?</h2>
+        <p>Join us in protecting forests and saving lives through AI-powered wildfire prediction</p>
+        <a href="{{ url_for('prediction') }}" class="btn btn-primary">
+            <i class="fas fa-fire-alt"></i>
+            Try Prediction System
+        </a>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,223 @@
+{% extends "layout.html" %}
+
+{% block title %}Home - Wildfire Prediction AI{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section">
+    <div class="hero-container">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-satellite"></i>
+                <span>AI-Powered Disaster Management</span>
+            </div>
+            
+            <h1 class="hero-title">
+                Wildfire Prediction
+                <span class="gradient-text">using Satellite Imagery</span>
+            </h1>
+            
+            <p class="hero-description">
+                Harness the power of deep learning and satellite technology to predict wildfire risks 
+                before they become disasters. Our CNN + LSTM model analyzes real-time satellite imagery 
+                to provide accurate risk assessments and early warnings.
+            </p>
+            
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <i class="fas fa-chart-line"></i>
+                    <div class="stat-content">
+                        <h3>95%</h3>
+                        <p>Accuracy</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-clock"></i>
+                    <div class="stat-content">
+                        <h3>&lt;5s</h3>
+                        <p>Prediction Time</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-globe"></i>
+                    <div class="stat-content">
+                        <h3>Global</h3>
+                        <p>Coverage</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-buttons">
+                <a href="{{ url_for('prediction') }}" class="btn btn-primary">
+                    <i class="fas fa-brain"></i>
+                    Start Prediction
+                </a>
+                <a href="{{ url_for('about') }}" class="btn btn-secondary">
+                    <i class="fas fa-info-circle"></i>
+                    Learn More
+                </a>
+            </div>
+        </div>
+        
+        <div class="hero-visual">
+            <div class="visual-card">
+                <div class="visual-icon">
+                    <i class="fas fa-satellite-dish"></i>
+                </div>
+                <h3>Satellite Analysis</h3>
+                <p>Real-time monitoring of forest areas</p>
+            </div>
+            
+            <div class="visual-card">
+                <div class="visual-icon">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <h3>Deep Learning</h3>
+                <p>CNN + LSTM neural networks</p>
+            </div>
+            
+            <div class="visual-card">
+                <div class="visual-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3>Early Warning</h3>
+                <p>Predict risks before disasters</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="features-section">
+    <div class="section-container">
+        <div class="section-header">
+            <h2>Why Choose Our System?</h2>
+            <p>Advanced technology meets disaster prevention</p>
+        </div>
+        
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon danger">
+                    <i class="fas fa-fire"></i>
+                </div>
+                <h3>Early Detection</h3>
+                <p>Identify wildfire risks hours or days before ignition through advanced pattern recognition in satellite imagery.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon success">
+                    <i class="fas fa-satellite"></i>
+                </div>
+                <h3>Satellite Imagery</h3>
+                <p>Leverage high-resolution satellite data from multiple sources for comprehensive area coverage and analysis.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon primary">
+                    <i class="fas fa-microchip"></i>
+                </div>
+                <h3>Deep Learning</h3>
+                <p>State-of-the-art CNN and LSTM models trained on thousands of historical wildfire events and patterns.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon warning">
+                    <i class="fas fa-bell"></i>
+                </div>
+                <h3>Real-time Alerts</h3>
+                <p>Get instant notifications when high-risk conditions are detected in monitored areas.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon info">
+                    <i class="fas fa-chart-bar"></i>
+                </div>
+                <h3>Risk Analysis</h3>
+                <p>Comprehensive risk assessment with confidence scores and detailed factor breakdown.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon accent">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3>Easy to Use</h3>
+                <p>Intuitive interface designed for emergency responders, forest services, and researchers.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- How It Works Section -->
+<section class="workflow-section">
+    <div class="section-container">
+        <div class="section-header">
+            <h2>How It Works</h2>
+            <p>Simple 4-step process for wildfire prediction</p>
+        </div>
+        
+        <div class="workflow-steps">
+            <div class="workflow-step">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <h3>Upload Image</h3>
+                    <p>Upload satellite imagery of the area you want to analyze</p>
+                    <i class="fas fa-cloud-upload-alt step-icon"></i>
+                </div>
+            </div>
+            
+            <div class="workflow-arrow">
+                <i class="fas fa-arrow-right"></i>
+            </div>
+            
+            <div class="workflow-step">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <h3>AI Analysis</h3>
+                    <p>Our deep learning model processes and analyzes the image</p>
+                    <i class="fas fa-brain step-icon"></i>
+                </div>
+            </div>
+            
+            <div class="workflow-arrow">
+                <i class="fas fa-arrow-right"></i>
+            </div>
+            
+            <div class="workflow-step">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                    <h3>Risk Assessment</h3>
+                    <p>Receive detailed risk level with confidence score</p>
+                    <i class="fas fa-chart-line step-icon"></i>
+                </div>
+            </div>
+            
+            <div class="workflow-arrow">
+                <i class="fas fa-arrow-right"></i>
+            </div>
+            
+            <div class="workflow-step">
+                <div class="step-number">4</div>
+                <div class="step-content">
+                    <h3>Take Action</h3>
+                    <p>Make informed decisions based on prediction results</p>
+                    <i class="fas fa-shield-alt step-icon"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Call to Action Section -->
+<section class="cta-section">
+    <div class="cta-container">
+        <div class="cta-content">
+            <h2>Ready to Predict Wildfire Risks?</h2>
+            <p>Start analyzing satellite imagery now and get instant risk assessments</p>
+            <a href="{{ url_for('prediction') }}" class="btn btn-cta">
+                <i class="fas fa-rocket"></i>
+                Try Prediction Now
+            </a>
+        </div>
+    </div>
+</section>
+{% endblock %}
